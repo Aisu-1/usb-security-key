@@ -50,8 +50,8 @@ As for mistakes and fixes, I really struggled with crossing traces... Even with 
 The first DRC showed isolated GND pads and thermal relief connection errors, so I fixed them by adding traces and adjusting the copper zone settings!
 The rest were minor issues like the text size of R3.
 
-![PCB 2D](Photo/pcb-2d.png)
-![PCB 3D](Photo/pcb-3d.png)
+![PCB 2D](Photo/PCB-2d.png)
+![PCB 3D](Photo/PCB-3d.png)
 ![DRC Zero](Photo/drc-zero.png)
 
 Next up, I'll probably design the 3D case and export the Gerber and BOM files for PCB fabrication!
