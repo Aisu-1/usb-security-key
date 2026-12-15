@@ -37,7 +37,7 @@ I also wanted to learn KiCad properly—and since I'm usually a "vibe coder," I 
 
 ## CAD & Firmware
 
-- **CAD Source (Onshape):** [Onshape Public Project](TODO_ONSHAPE_URL) *(replace with public link before submitting)*
+- **CAD Source (Onshape):** [Onshape Public Project](https://cad.onshape.com/documents/204f1618d115981c027ff0ba/w/a32627ae54992894cdcf9552/e/a6dfdf0f437699dbde0d713e?renderMode=0&uiState=6b215f73f0025b3c20f4138d)
 - **STEP Model:** `PCB/SealKey.step` *(update with full assembly STEP including case)*
 - **Firmware:** Minimal PlatformIO hardware bring-up test in `Firmware/` (USB-C serial, WS2812B status LED, button input, and ATECC608B I2C detection at `0x60`).
 
