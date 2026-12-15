@@ -1,0 +1,18 @@
+Item,Designator,Qty,Unit Price (USD),Total (USD),Vendor,Link,Notes
+PCB Fabrication + Economic PCBA (Setup + Stencil),PCB,1,11.50,11.50,JLCPCB,https://jlcpcb.com/parts,5 PCBs + 2 pcs Economic SMT setup/stencil
+USB-C Receptacle (TYPE-C-31-M-12),J1,1,0.00,0.00,JLCPCB (PCBA),https://jlcpcb.com/partdetail/TYPE-C-31-M-12/C165948,incl. in JLC order (Extended +$3 feeder + part)
+5.1k Ohm 0603 Resistor,R1 R3,2,0.00,0.00,JLCPCB (PCBA),https://jlcpcb.com/parts,incl. in JLC order (Basic part)
+10k Ohm 0603 Resistor,R2,1,0.00,0.00,JLCPCB (PCBA),https://jlcpcb.com/parts,incl. in JLC order (Basic part)
+4.7k Ohm 0603 Resistor,R4 R5,2,0.00,0.00,JLCPCB (PCBA),https://jlcpcb.com/parts,incl. in JLC order (Basic part)
+1uF 0603 Capacitor,C1 C2 C3,3,0.00,0.00,JLCPCB (PCBA),https://jlcpcb.com/parts,incl. in JLC order (Basic part)
+100nF 0603 Capacitor,C4 C5,2,0.00,0.00,JLCPCB (PCBA),https://jlcpcb.com/parts,incl. in JLC order (Basic part)
+JLCPCB PCBA Parts & Feeder Fee Estimate,-,1,4.00,4.00,JLCPCB,https://jlcpcb.com/parts,Extended fee for USB-C + Basic 0603 parts cost
+JLCPCB Shipping to Japan,-,1,5.00,5.00,JLCPCB,-,OCS/Global Standard Direct
+ESP32-S3-MINI-1-N8,U1,1,4.76,4.76,LCSC,https://www.lcsc.com/product-detail/WiFi-Modules_Espressif-Systems-ESP32-S3-MINI-1-N8_C2913206.html,Hand solder
+ATECC608B-SSHDA-T,U3,1,0.91,0.91,LCSC,https://www.lcsc.com/product-detail/C1518769.html,Hand solder (SOIC-8)
+AP2112K-3.3TRG1,U2,1,0.15,0.15,LCSC,https://www.lcsc.com/product-detail/C51118.html,Hand solder (SOT-23-5)
+WS2812B-B 5050 RGB LED,D1,1,0.15,0.15,Akizuki / LCSC,https://akizukidenshi.com/catalog/g/g116029,Hand solder
+Tactile Switch (TL3342F260QG),SW1 SW2,2,0.25,0.50,LCSC,https://www.lcsc.com/product-detail/C2886894.html,Hand solder
+LCSC Shipping to Japan,-,1,6.00,6.00,LCSC,-,Global Standard Direct Line
+3D Printed Enclosure (PETG ~10g),Case,1,0.25,0.25,Self-printed,https://www.elegoo.com/products/elegoo-rapid-petg-filament-1-75mm-1kg,already own (pro-rated filament cost)
+Total including shipping,-,-,-,33.22,-,-,All parts + PCBA + shipping
