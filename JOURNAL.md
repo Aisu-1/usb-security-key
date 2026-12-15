@@ -3,7 +3,7 @@ title: "SealKey"
 github: "https://github.com/Aisu-1/usb-security-key"
 description: "A project to create a physical key that can be plugged into devices like PCs or smartphones, allowing access to be controlled via a physical button."
 created_at: "2026-12-13"
-total_time: "6h"
+total_time: "8h"
 ---
 ## Dec 13, 2026: The First Step
 
@@ -69,5 +69,17 @@ Where I got stuck was that four pillars from the USB-C pins wouldn't go away for
 ![3D Case Screenshot](Photo/3d-case.png)
 
 Next up, I'll be writing the firmware and finishing up the required docs!
+
+**Total time spent: 2h**
+
+## Dec 16, 2026: Minimal Firmware, BOM, README, and Manufacturing Files
+
+Today I wrote the minimal test firmware in PlatformIO and got the build to pass!
+When checking parts for `bom.csv`, I found out that the ESP32-S3-MINI-1 isn't supported on JLCPCB Economic PCBA (Standard only). To keep costs reasonable, I decided to use Economic PCBA for the USB-C and 0603 parts, and hand-solder the rest like the ESP32-S3 and ATECC608B myself.
+
+I also put together the README, exported the full assembly STEP file from Onshape, and generated the Gerbers (`gerbers.zip`) in KiCad.
+Where I got stuck was that some parts were hidden when I first exported the STEP file, and I accidentally dumped the Gerber files straight into the `PCB/` folder before cleaning them up into `gerbers.zip`.
+
+![Gerber Export](Photo/gerber-export.png)
 
 **Total time spent: 2h**
